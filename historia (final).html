@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Explora la historia con lengua de señas colombiana. Plataforma educativa accesible e inclusiva.">
+  <meta name="keywords" content="historia, lengua de señas, LSC, educación inclusiva, Colombia, historia universal">
+  <meta name="author" content="Emerson bejarano">
+
+  <title>Historia en señas | Aprende historia con LSC</title>
+
+  <!-- TailwindCSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Feather icons -->
+  <script src="https://unpkg.com/feather-icons"></script>
+
+  <!-- Enlace a tu CSS externo solicitado -->
+  <link rel="stylesheet" href="style.css">
+
+  <style>
+    /* Pequeñas mejoras visuales */
+    .card-img { height: 180px; object-fit: cover; width: 100%; border-radius: .5rem; }
+    .hidden-section { display: none; }
+    .visible-section { display: block; }
+    /* Memory card size */
+    .memory-card { height: 120px; border-radius: .5rem; overflow: hidden; }
+  </style>
+</head>
+
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- BLOQUE INTEGRADO SOLICITADO por ti -->
+  <nav> LSC </nav>
+
+  <section class="fade-in">
+      <h1>Bienvenido</h1>
+      <p>Contenido de ejemplo...</p>
+  </section>
+  <!-- /BLOQUE INTEGRADO -->
+
+  <!-- NAVBAR (original) -->
+  <header class="bg-blue-600 text-white shadow">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-4">
+        <div class="text-2xl font-bold">Historia en señas</div>
+        <nav class="hidden md:flex gap-4 text-sm">
+          <a href="#colombia" class="hover:underline">Historia Colombia</a>
+          <a href="#universal" class="hover:underline">Historia Universal</a>
+          <a href="#juegos" class="hover:underline">Juegos</a>
+          <a href="#contacto" class="hover:underline">Contacto</a>
+        </nav>
+      </div>
+      <div class="text-sm">Aprende con Lengua de Señas Colombiana (LSC)</div>
+    </div>
+  </header>
+
+  <main class="container mx-auto px-4 py-10">
+    <!-- HERO -->
+    <section class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white rounded-2xl p-8 mb-10 text-center">
+      <h1 class="text-4xl md:text-5xl font-extrabold mb-4">Explora la historia con lengua de señas</h1>
+      <p class="text-lg md:text-xl mb-6">Una experiencia educativa inclusiva y accesible para todos</p>
+      <div class="flex justify-center gap-4">
+        <a href="#colombia" class="bg-white text-blue-600 px-5 py-2 rounded-full font-semibold hover:bg-gray-100">Historia de Colombia</a>
+        <a href="#universal" class="border-2 border-white px-5 py-2 rounded-full font-semibold hover:bg-white hover:text-blue-600">Historia Universal</a>
+      </div>
+    </section>
+
+    <!-- HISTORIA DE COLOMBIA -->
+    <section id="colombia" class="mb-12">
+      <div class="md:flex md:items-center md:gap-8">
+        <div class="md:w-1/2">
+          <h2 class="text-3xl font-bold mb-4">Historia de Colombia</h2>
+          <p class="text-gray-600 mb-4">
+            Descubre los eventos más importantes de nuestra independencia y formación como nación,
+            presentados con recursos en Lengua de Señas Colombiana (LSC).
+          </p>
+
+          <ul class="space-y-2 text-gray-700">
+            <li class="flex items-start gap-2"><i data-feather="check-circle"></i><span>Videos con intérpretes certificados en LSC</span></li>
+            <li class="flex items-start gap-2"><i data-feather="check-circle"></i><span>Líneas de tiempo interactivas con descripción visual</span></li>
+            <li class="flex items-start gap-2"><i data-feather="check-circle"></i><span>Mapas históricos con audio-descripción y subtítulos</span></li>
+          </ul>
+
+          <div class="mt-6">
+            <a href="#video-independencia" class="bg-blue-600 text-white px-5 py-2 rounded-lg font-semibold hover:bg-blue-700">Ver video en LSC</a>
+          </div>
+        </div>
+
+        <div class="md:w-1/2 mt-6 md:mt-0">
+          <img src="https://biblored.gov.co/sites/default/files/2025-07/image-8.jpg"
+               alt="Pintura que representa la firma del Acta de Independencia de Colombia el 20 de julio de 1810"
+               class="rounded-xl shadow-lg w-full object-cover">
+        </div>
+      </div>
+
+      <!-- Video de independencia -->
+      <div id="video-independencia" class="mt-8 bg-white rounded-xl shadow p-4">
+        <h3 class="text-2xl font-bold mb-3">Independencia de Colombia — LSC</h3>
+        <div class="aspect-video rounded-xl overflow-hidden mb-3">
+          <!-- Video embebido (reemplaza el src si deseas otro video) -->
+          <iframe width="1200" height="1015" src="https://www.youtube.com/embed/Dec7a0rfbnk?si=8w653SKbe5HNh4hT" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe> title="Independencia de Colombia LSC" allowfullscreen></iframe>
+        </div>
+        <p class="text-sm text-gray-500">Referencia: Insor Educativo Colombia.</p>
+      </div>
+    </section>
+
+    <!-- HISTORIA UNIVERSAL -->
+    <section id="universal" class="mb-12">
+      <h2 class="text-3xl font-bold text-center mb-8">Historia Universal</h2>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <article class="bg-white rounded-xl p-4 shadow">
+          <img src="https://www.clarin.com/2016/10/21/HkxbMHdRXl_1256x620.jpg" alt="Pirámides de Egipto" class="card-img mb-4">
+          <h4 class="font-bold text-lg">Antiguo Egipto</h4>
+          <p class="text-sm text-gray-600 mb-3">Faraones, pirámides y la civilización del Nilo.</p>
+          <a href="#video-egipto" class="text-blue-600 font-semibold">Ver en LSC</a>
+        </article>
+
+        <article class="bg-white rounded-xl p-4 shadow">
+          <img src="https://thumbs.dreamstime.com/b/antiguos-romanos-se%C3%B1alan-antecedentes-del-conquistador-de-estatua-imperador-colosseum-old-europe-159559594.jpg" alt="Imperio Romano" class="card-img mb-4">
+          <h4 class="font-bold text-lg">Imperio Romano</h4>
+          <p class="text-sm text-gray-600 mb-3">Fundación, expansión y legado.</p>
+          <a href="#video-romano" class="text-blue-600 font-semibold">Ver en LSC</a>
+        </article>
+
+        <article class="bg-white rounded-xl p-4 shadow">
+          <img src="https://www.cuales.es/wp-content/uploads/2023/09/la-revolucion-industrial.jpg" alt="Revolución Industrial" class="card-img mb-4">
+          <h4 class="font-bold text-lg">Revolución Industrial</h4>
+          <p class="text-sm text-gray-600 mb-3">Cambios tecnológicos y sociales.</p>
+          <a href="#video-industrial" class="text-blue-600 font-semibold">Ver en LSC</a>
+        </article>
+      </div>
+
+      <!-- Videos universales -->
+      <div class="mt-10 space-y-8">
+        <div id="video-egipto" class="bg-white rounded-xl p-4 shadow">
+          <h3 class="text-xl font-bold mb-3">Antiguo Egipto LSC </h3>
+          <div class="aspect-video rounded-xl overflow-hidden mb-2">
+           <iframe width="1200" height="1015" src="https://www.youtube.com/embed/CQlnDAgm4OA?si=8vVxehvGNlv9GQ1G" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <p class="text-sm text-gray-500">Referencia:teresa lopez (creadora de este video).</p>
+        </div>
+
+        <div id="video-romano" class="bg-white rounded-xl p-4 shadow">
+          <h3 class="text-xl font-bold mb-3">Imperio Romano LSC </h3>
+          <div class="aspect-video rounded-xl overflow-hidden mb-2">
+<iframe width="1200" height="1015" src="https://www.youtube.com/embed/zUR9eB6Gvkk?si=juzl5ZVGS7h3Buxz" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>          
+<p class="text-sm text-gray-500">Referencia: INGRID CRISTINA MUÑOZ BARRIOS(creadora de este video).</p>
+        </div>
+
+        <div id="video-industrial" class="bg-white rounded-xl p-4 shadow">
+          <h3 class="text-xl font-bold mb-3">Revolución Industrial — LSC</h3>
+          <div class="aspect-video rounded-xl overflow-hidden mb-2">
+            <iframe width="1200" height="1000" src="https://www.youtube.com/embed/Lebz89KlZcs?si=C_hyTNCOvuUqrNaR" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <p class="text-sm text-gray-500">Referencia: Daniela Panadero (creadora de este video)LSC.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- JUEGOS -->
+    <section id="juegos" class="mb-12 bg-white rounded-xl p-6 shadow">
+      <h2 class="text-3xl font-bold text-center mb-6">Juegos Educativos</h2>
+
+      <div class="grid md:grid-cols-2 gap-6 mb-6">
+        <div class="bg-blue-50 p-6 rounded-lg">
+          <h3 class="text-xl font-bold mb-3">Quiz de Historia</h3>
+          <p class="text-gray-600 mb-4">Pon a prueba tus conocimientos sobre historia de Colombia y universal.</p>
+          <button id="btn-quiz" class="bg-blue-600 text-white px-5 py-2 rounded-md font-semibold hover:bg-blue-700">Comenzar quiz</button>
+        </div>
+
+        <div class="bg-indigo-50 p-6 rounded-lg">
+          <h3 class="text-xl font-bold mb-3">Memoria Histórica</h3>
+          <p class="text-gray-600 mb-4">Encuentra las parejas de personajes y eventos históricos.</p>
+          <button id="btn-memory" class="bg-indigo-600 text-white px-5 py-2 rounded-md font-semibold hover:bg-indigo-700">Jugar ahora</button>
+        </div>
+      </div>
+
+      <!-- Contenedores de los juegos (ocultos hasta activar) -->
+      <div id="quiz-container" class="hidden-section bg-white rounded-xl p-6 shadow">
+        <h3 class="text-2xl font-bold mb-4">Quiz de Historia</h3>
+        <div id="quiz-question" class="text-lg font-semibold mb-4"></div>
+        <div id="quiz-options" class="space-y-3 mb-4"></div>
+        <div class="flex gap-3">
+          <button id="next-question" class="hidden bg-blue-600 text-white px-4 py-2 rounded-md font-semibold">Siguiente</button>
+          <button id="finish-quiz" class="hidden bg-gray-300 px-4 py-2 rounded-md">Finalizar</button>
+        </div>
+        <p id="quiz-result" class="mt-4 font-bold"></p>
+      </div>
+
+      <div id="memory-container" class="hidden-section bg-white rounded-xl p-6 shadow mt-6">
+        <h3 class="text-2xl font-bold mb-4">Memoria Histórica</h3>
+        <div id="memory-grid" class="grid grid-cols-4 gap-3 mb-4"></div>
+        <p id="memory-result" class="font-bold"></p>
+        <button id="restart-memory" class="mt-3 bg-indigo-600 text-white px-4 py-2 rounded-md">Reiniciar</button>
+      </div>
+    </section>
+
+    <!-- PERSONAJES (pequeña galería) -->
+    <section id="personajes" class="mb-12">
+      <h2 class="text-3xl font-bold mb-6 text-center">Personajes Históricos</h2>
+      <div class="grid md:grid-cols-4 gap-6">
+        <div class="text-center">
+          <div class="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-blue-500 mb-3">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn13HTp9NoBtGiTADkl0maLyWsY1FFTeUudQ&s" alt="Simón Bolívar" class="w-full h-full object-cover">
+          </div>
+          <h4 class="font-bold">Simón Bolívar</h4>
+          <p class="text-sm text-gray-600">Libertador</p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-blue-500 mb-3">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Policarpa_Salabarrieta.jpg" alt="Policarpa Salavarrieta" class="w-full h-full object-cover">
+          </div>
+          <h4 class="font-bold">Policarpa Salavarrieta</h4>
+          <p class="text-sm text-gray-600">Heroína de la independencia</p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-blue-500 mb-3">
+            <img src="https://content-historia.nationalgeographic.com.es/medio/2021/01/02/termometro-galileo_55125cfe_550x583.jpg" alt="Galileo Galilei" class="w-full h-full object-cover">
+          </div>
+          <h4 class="font-bold">Galileo Galilei</h4>
+          <p class="text-sm text-gray-600">Padre de la astronomía moderna</p>
+        </div>
+
+        <div class="text-center">
+          <div class="w-32 h-32 mx-auto rounded-full overflow-hidden border-4 border-blue-500 mb-3">
+            <img src="https://sebbm.es/wp-content/uploads/marie_curie.jpg" alt="Marie Curie" class="w-full h-full object-cover">
+          </div>
+          <h4 class="font-bold">Marie Curie</h4>
+          <p class="text-sm text-gray-600">Pionera en radiactividad</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="mb-12 bg-white rounded-xl p-6 shadow">
+      <h2 class="text-2xl font-bold mb-4">Contáctanos</h2>
+      <form id="contact-form" class="grid gap-4 max-w-xl">
+        <label>
+          <span class="block text-sm font-semibold mb-1">Nombre</span>
+          <input required name="nombre" class="w-full border rounded px-3 py-2" />
+        </label>
+
+        <label>
+          <span class="block text-sm font-semibold mb-1">Correo</span>
+          <input required type="email" name="email" class="w-full border rounded px-3 py-2" />
+        </label>
+
+        <label>
+          <span class="block text-sm font-semibold mb-1">Mensaje</span>
+          <textarea required name="mensaje" rows="4" class="w-full border rounded px-3 py-2"></textarea>
+        </label>
+
+        <button type="submit" class="bg-blue-600 text-white px-4 py-2 rounded-md font-semibold">Enviar mensaje</button>
+        <p id="contact-status" class="text-sm text-green-600 font-semibold hidden mt-2">¡Mensaje enviado (simulado)!</p>
+      </form>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-gray-800 text-gray-200 py-8">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <div class="mb-4">Historia para sordos — Plataforma educativa accesible</div>
+      <div class="text-sm text-gray-400">© 2025 HistorySign Explorer. Todos los derechos a sus respectivos autores.</div>
+    </div>
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script>
+    // Render icons
+    feather.replace();
+
+    /***************** QUIZ *****************/
+    const quizData = [
+      { question: "¿En qué año se firmó el Acta de Independencia de Colombia?", options: ["1810", "1819", "1821", "1808"], answer: "1810" },
+      { question: "¿Quién fue conocido como el Libertador?", options: ["Napoleón", "Simón Bolívar", "San Martín", "Nariño"], answer: "Simón Bolívar" },
+      { question: "¿Dónde se originó la Revolución Industrial?", options: ["Alemania", "Francia", "Inglaterra", "Italia"], answer: "Inglaterra" }
+    ];
+
+    let quizIndex = 0;
+    let quizScore = 0;
+
+    const btnQuiz = document.getElementById('btn-quiz');
+    const quizContainer = document.getElementById('quiz-container');
+    const quizQuestion = document.getElementById('quiz-question');
+    const quizOptions = document.getElementById('quiz-options');
+    const nextQuestionBtn = document.getElementById('next-question');
+    const finishQuizBtn = document.getElementById('finish-quiz');
+    const quizResult = document.getElementById('quiz-result');
+
+    function showQuiz() {
+      quizContainer.classList.remove('hidden-section');
+      quizContainer.classList.add('visible-section');
+      quizIndex = 0;
+      quizScore = 0;
+      quizResult.textContent = '';
+      loadQuizQuestion();
+    }
+
+    function loadQuizQuestion() {
+      const q = quizData[quizIndex];
+      quizQuestion.textContent = q.question;
+      quizOptions.innerHTML = '';
+      q.options.forEach(opt => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'w-full text-left bg-gray-100 py-2 px-3 rounded hover:bg-gray-200 font-medium';
+        b.textContent = opt;
+        b.onclick = () => {
+          Array.from(quizOptions.children).forEach(ch => ch.disabled = true);
+          if (opt === q.answer) {
+            b.classList.add('bg-green-500', 'text-white');
+            quizScore++;
+          } else {
+            b.classList.add('bg-red-500', 'text-white');
+            // marcar la correcta
+            Array.from(quizOptions.children).forEach(ch => {
+              if (ch.textContent === q.answer) ch.classList.add('bg-green-500', 'text-white');
+            });
+          }
+          nextQuestionBtn.classList.remove('hidden');
+          finishQuizBtn.classList.remove('hidden');
+        };
+        quizOptions.appendChild(b);
+      });
+      nextQuestionBtn.classList.add('hidden');
+      finishQuizBtn.classList.add('hidden');
+      quizResult.textContent = '';
+    }
+
+    nextQuestionBtn.addEventListener('click', () => {
+      quizIndex++;
+      if (quizIndex >= quizData.length) {
+        endQuiz();
+      } else {
+        loadQuizQuestion();
+      }
+    });
+
+    finishQuizBtn.addEventListener('click', endQuiz);
+
+    function endQuiz() {
+      quizQuestion.textContent = '';
+      quizOptions.innerHTML = '';
+      nextQuestionBtn.classList.add('hidden');
+      finishQuizBtn.classList.add('hidden');
+      quizResult.textContent = `¡Quiz finalizado! Puntaje: ${quizScore} / ${quizData.length}`;
+    }
+
+    btnQuiz.addEventListener('click', showQuiz);
+
+    /***************** MEMORY GAME *****************/
+    const memoryDeck = [
+      { id: 1, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn13HTp9NoBtGiTADkl0maLyWsY1FFTeUudQ&s" },
+      { id: 1, img: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Policarpa_Salabarrieta.jpg" },
+      { id: 2, img: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn13HTp9NoBtGiTADkl0maLyWsY1FFTeUudQ&s" },
+      { id: 2, img: "https://content-historia.nationalgeographic.com.es/medio/2021/01/02/termometro-galileo_55125cfe_550x583.jpg" },
+      { id: 3, img: "https://upload.wikimedia.org/wikipedia/commons/d/d5/Policarpa_Salabarrieta.jpg" },
+      { id: 3, img: "https://sebbm.es/wp-content/uploads/marie_curie.jpg" },
+      { id: 4, img: "https://content-historia.nationalgeographic.com.es/medio/2021/01/02/termometro-galileo_55125cfe_550x583.jpg" },
+      { id: 4, img: "https://sebbm.es/wp-content/uploads/marie_curie.jpg" }
+    ];
+
+    const btnMemory = document.getElementById('btn-memory');
+    const memoryContainer = document.getElementById('memory-container');
+    const memoryGrid = document.getElementById('memory-grid');
+    const memoryResult = document.getElementById('memory-result');
+    const restartMemoryBtn = document.getElementById('restart-memory');
+
+    let firstCard = null;
+    let secondCard = null;
+    let lockBoard = false;
+    let matches = 0;
+
+    function shuffle(array) {
+      return array.sort(() => Math.random() - 0.5);
+    }
+
+    function startMemory() {
+      memoryContainer.classList.remove('hidden-section');
+      memoryContainer.classList.add('visible-section');
+      memoryGrid.innerHTML = '';
+      memoryResult.textContent = '';
+      firstCard = null;
+      secondCard = null;
+      lockBoard = false;
+      matches = 0;
+
+      const deck = shuffle([...memoryDeck]); // copia y mezcla
+      deck.forEach(item => {
+        const card = document.createElement('button');
+        card.className = 'memory-card bg-blue-200 rounded-lg flex items-center justify-center cursor-pointer overflow-hidden';
+        card.dataset.id = item.id;
+        card.dataset.img = item.img;
+        card.setAttribute('aria-label', 'Carta oculta');
+        card.onclick = () => revealCard(card);
+        memoryGrid.appendChild(card);
+      });
+    }
+
+    function revealCard(card) {
+      if (lockBoard || card === firstCard || card.classList.contains('matched')) return;
+      // mostrar imagen
+      card.innerHTML = `<img src="${card.dataset.img}" alt="Personaje histórico" class="w-full h-full object-cover">`;
+      card.classList.add('revealed');
+
+      if (!firstCard) {
+        firstCard = card;
+        return;
+      }
+      secondCard = card;
+      lockBoard = true;
+
+      if (firstCard.dataset.id === secondCard.dataset.id) {
+        firstCard.classList.add('matched');
+        secondCard.classList.add('matched');
+        matches += 2;
+        resetTurn(true);
+      } else {
+        setTimeout(() => {
+          firstCard.innerHTML = '';
+          secondCard.innerHTML = '';
+          resetTurn(false);
+        }, 900);
+      }
+
+      if (matches === memoryDeck.length) {
+        memoryResult.textContent = '¡Juego completado!';
+      }
+    }
+
+    function resetTurn(matchedPair) {
+      firstCard = null;
+      secondCard = null;
+      lockBoard = false;
+    }
+
+    btnMemory.addEventListener('click', startMemory);
+    restartMemoryBtn.addEventListener('click', startMemory);
+
+    /***************** CONTACTO (simulado) *****************/
+    const contactForm = document.getElementById('contact-form');
+    const contactStatus = document.getElementById('contact-status');
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      // Aquí podrías enviar a Formspree / servidor real.
+      contactStatus.classList.remove('hidden');
+      contactStatus.classList.add('block');
+      setTimeout(() => {
+        contactStatus.classList.add('hidden');
+        contactForm.reset();
+      }, 2200);
+    });
+
+    /***************** ENLACES SUAVES (smooth scroll) *****************/
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', function (e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+      });
+    });
+  </script>
+
+  <!-- Tu script de animaciones externo solicitado -->
+  <script src="historia.js"></script>
+</body>
+</html>
+
+
+
+
